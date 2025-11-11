@@ -1,0 +1,12 @@
+/node_modulus
+node_modules/
+
+dist/
+
+.parcel-cache/
+
+ build/
+ assests/
+ .postcssrc/
+ node_modules
+Images Folder
